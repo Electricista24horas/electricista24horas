@@ -1,40 +1,258 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Descargas Eléctricas en Artefactos o Canillas: Emergencia 24 hs</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <meta name="description" content="Cosquilleo o descarga eléctrica al tocar heladera, lavarropas, canillas o griferías. Riesgo eléctrico y qué hacer de inmediato con atención 24 hs en CABA y GBA.">
+
+  <meta name="theme-color" content="#111111">
+
+  <title>Descargas Eléctricas en Artefactos o Canillas: Emergencia 24 hs | Electricista Matriculado</title>
+
   <link rel="canonical" href="https://electricista24horas.com.ar/urgencias/descargas-electricas-en-artefactos-o-canillas.html">
+
+  <meta name="robots" content="index,follow">
+
   <style>
-    :root { --primary: #0f172a; --accent: #eab308; --accent-dark: #ca8a04; --bg: #f8fafc; --text: #1e293b; --muted: #475569; --card: #ffffff; --border: #e2e8f0; }
+    :root {
+      --ink: #111;
+      --paper: #fff;
+      --yellow: #ffd21a;
+      --muted: #5b5b5b;
+      --line: #e8e8e8;
+    }
+
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    header { background: var(--primary); color: #fff; padding: 1rem 1.25rem; border-bottom: 3px solid var(--accent); }
-    .nav { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
-    .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; }
-    .brand span { color: var(--accent); }
-    .nav-links a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: .95rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; }
-    .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
-    .breadcrumb a { color: var(--muted); text-decoration: none; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: 0 2px 10px rgba(15,23,42,.04); margin-bottom: 1.5rem; }
-    h1 { font-size: 1.9rem; line-height: 1.25; color: var(--primary); margin-top: 0; }
-    h2 { font-size: 1.35rem; color: var(--primary); margin-top: 1.75rem; border-left: 4px solid var(--accent); padding-left: .75rem; }
-    .alert { background: #fef9c3; border-left: 4px solid var(--accent-dark); padding: 1rem 1.25rem; border-radius: 8px; margin: 1.25rem 0; }
-    .cta-box { background: var(--primary); color: #fff; border-radius: 12px; padding: 1.75rem; text-align: center; margin: 2rem 0; }
-    .cta-box h2 { color: #fff; border: none; padding: 0; margin-top: 0; }
-    .btn { display: inline-block; background: var(--accent); color: var(--primary); font-weight: 800; text-decoration: none; padding: .85rem 1.4rem; border-radius: 8px; margin: .4rem; font-size: 1rem; }
-    .btn:hover { background: #facc15; }
-    .btn-outline { background: transparent; color: #fff; border: 2px solid var(--accent); }
-    .btn-outline:hover { background: rgba(234,179,8,.15); }
-    .related ul { padding-left: 1.2rem; }
-    .related li { margin-bottom: .5rem; }
-    .related a { color: #0369a1; font-weight: 600; text-decoration: none; }
-    .related a:hover { text-decoration: underline; }
-    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 1.5rem 1rem; font-size: .9rem; margin-top: 3rem; line-height: 1.6; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: min(1080px, 92%);
+      margin: auto;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      border-bottom: 4px solid var(--yellow);
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 900;
+      letter-spacing: .3px;
+    }
+
+    .brand span { color: var(--yellow); }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 12px 17px;
+      border-radius: 8px;
+    }
+
+    .yellow {
+      background: var(--yellow);
+      color: #111;
+    }
+
+    .outline {
+      border: 1px solid #777;
+      color: #fff;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #111, #252525);
+      color: #fff;
+      padding: 52px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: .82rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+      margin: 14px 0;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e7e7e7;
+      max-width: 720px;
+    }
+
+    .hero .btn { margin: 8px 8px 0 0; }
+
+    .proof {
+      background: #242424;
+      border: 1px solid #444;
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .proof strong {
+      color: var(--yellow);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .proof p {
+      font-size: .98rem;
+      margin: 8px 0;
+    }
+
+    .proof .muted { color: #ccc; }
+
+    .strip {
+      background: var(--yellow);
+      padding: 13px 0;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    section { padding: 46px 0; }
+
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+    }
+
+    h3 { margin: 0 0 8px; }
+
+    .lead {
+      color: var(--muted);
+      max-width: 820px;
+      margin: 0 0 26px;
+    }
+
+    .article-card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px;
+      background: #fff;
+    }
+
+    .article-card h2 {
+      border-left: 5px solid var(--yellow);
+      padding-left: 14px;
+      margin-top: 30px;
+    }
+
+    .article-card h2:first-of-type {
+      margin-top: 22px;
+    }
+
+    .article-card li { margin-bottom: 12px; }
+
+    .article-card p { color: #333; }
+
+    .alert {
+      background: #fff1f0;
+      border-left: 5px solid #d93025;
+      padding: 18px;
+      border-radius: 8px;
+      margin: 24px 0;
+    }
+
+    .alert strong { color: #a51d16; }
+
+    .soft { background: #f5f5f5; }
+
+    .related a {
+      font-weight: 700;
+      color: #111;
+    }
+
+    .related li { margin-bottom: 10px; }
+
+    .cta {
+      background: var(--yellow);
+      text-align: center;
+      padding: 46px 0;
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: 0 auto 18px;
+    }
+
+    .cta .btn {
+      background: #111;
+      color: #fff;
+      margin: 5px;
+    }
+
+    footer {
+      background: #111;
+      color: #ddd;
+      padding: 26px 0;
+      font-size: .92rem;
+    }
+
+    footer strong { color: #fff; }
+
+    @media(max-width:760px) {
+      .hero-grid { grid-template-columns: 1fr; }
+
+      .hero { padding: 42px 0; }
+
+      section { padding: 36px 0; }
+
+      .top {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav { width: 100%; }
+
+      nav .btn { flex: 1; }
+
+      .article-card { padding: 20px; }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -60,76 +278,244 @@
   }
   </script>
 </head>
+
 <body>
-  <header>
-    <nav class="nav">
-      <a href="/" class="brand">Electricista <span>24 Horas</span></a>
-      <div class="nav-links">
-        <a href="/">Inicio</a>
-        <a href="/urgencias/">Urgencias 24 hs</a>
-        <a href="/instalar.html">Instalaciones</a>
-      </div>
+
+<header>
+  <div class="wrap top">
+    <div class="brand">ELECTRICISTA <span>24 HORAS</span> · MATRICULADO</div>
+
+    <nav aria-label="Contacto">
+      <a class="btn yellow" href="tel:+541159156129">Llamar: 11 5915-6129</a>
+
+      <a class="btn outline"
+         href="https://wa.me/5491159156129?text=Hola%2C%20tengo%20una%20emergencia%20por%20descargas%20el%C3%A9ctricas%20y%20necesito%20atenci%C3%B3n%20urgente."
+         target="_blank"
+         rel="noopener">WhatsApp</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> › <a href="/urgencias/">Urgencias 24 hs</a> › Descargas eléctricas en artefactos o canillas
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+
+      <div>
+        <div class="eyebrow">Emergencia eléctrica · CABA y Gran Buenos Aires</div>
+
+        <h1>Descargas eléctricas en artefactos o canillas</h1>
+
+        <p>
+          Sentir cosquilleo o recibir una descarga al tocar una heladera,
+          lavarropas, canilla, ducha o superficie metálica es una señal
+          de peligro. No ignores esta situación.
+        </p>
+
+        <a class="btn yellow" href="tel:+541159156129">Llamar de urgencia</a>
+
+        <a class="btn outline"
+           href="https://wa.me/5491159156129?text=Hola%2C%20tengo%20una%20emergencia%20por%20descargas%20el%C3%A9ctricas%20y%20necesito%20atenci%C3%B3n%20urgente."
+           target="_blank"
+           rel="noopener">WhatsApp de urgencia</a>
+      </div>
+
+      <aside class="proof">
+        <strong>Atención directa del profesional</strong>
+
+        <p><b>Luciano Enrique Didiego</b><br>
+        Técnico Electricista Matriculado</p>
+
+        <p>COPIME · M.N. R003541</p>
+
+        <p>CTPBA · M.P. RIE-1-52559</p>
+
+        <p class="muted">
+          Atención de urgencias eléctricas en CABA y Gran Buenos Aires.
+          Disponibilidad y tiempo de llegada sujetos a confirmación.
+        </p>
+      </aside>
+
     </div>
+  </section>
 
-    <article class="card">
-      <h1>Descargas Eléctricas en Artefactos o Canillas: Emergencia 24 hs</h1>
-      <p>Sentir un cosquilleo o una descarga eléctrica al tocar una canilla, grifería, ducha eléctrica, heladera, lavarropas o estructura metálica es una señal de alerta grave. Significa que hay tensión donde no debería haberla o que las protecciones no están actuando como corresponde.</p>
+  <div class="strip">
+    Electricista matriculado · Atención de urgencias · Viviendas · PH · Consorcios · Comercios
+  </div>
 
-      <div class="alert">
-        <strong>Riesgo grave de electrocución:</strong> No toques la superficie que descarga, evitá el contacto con agua o pisos húmedos cerca del punto de falla y pedí asistencia urgente.
-      </div>
+  <section>
+    <div class="wrap">
 
-      <h2>Causas habituales de descarga o cosquilleo</h2>
-      <ul>
-        <li><strong>Fuga o derivación de tensión a masa:</strong> Un cable pelado, humedad o falla interna en un artefacto o luminaria transmite tensión hacia una carcasa o cañería.</li>
-        <li><strong>Deficiencia o ausencia de puesta a tierra:</strong> Sin una descarga a tierra adecuada o con conexiones defectuosas, la corriente busca camino a través de quien toca el elemento.</li>
-        <li><strong>Disyuntor diferencial ausente, trabado o con falla:</strong> El interruptor diferencial está diseñado para cortar ante fugas a tierra; si falla o no existe, el riesgo aumenta.</li>
-        <li><strong>Inversión de polaridad o fallas en el circuito:</strong> Conexiones incorrectas o deterioro de aislaciones en el tablero o los circuitos.</li>
-      </ul>
+      <article class="article-card">
 
-      <h2>Qué hacer de inmediato</h2>
-      <ol>
-        <li><strong>No vuelvas a tocar</strong> la canilla, artefacto o zona con descarga, especialmente si estás descalzo o mojado.</li>
-        <li><strong>Cortá la alimentación general</strong> desde el tablero si podés acceder de forma segura sin pasar por zonas húmedas o con riesgo.</li>
-        <li><strong>Contactá de urgencia</strong> para diagnosticar el origen de la fuga y verificar el estado del disyuntor y la puesta a tierra.</li>
-      </ol>
+        <div class="eyebrow">Seguridad eléctrica · Riesgo de electrocución</div>
 
-      <h2>Preguntas frecuentes</h2>
-      <h3>¿Qué significa sentir una descarga o cosquilleo en una canilla, ducha o artefacto?</h3>
-      <p>Que existe una derivación eléctrica o falla de aislación hacia partes metálicas o cañerías, con un riesgo importante si el sistema de protección no corta la corriente.</p>
+        <h2>¿Por qué sentís descargas eléctricas al tocar artefactos o canillas?</h2>
 
-      <h3>¿Qué hacer de inmediato si hay descarga eléctrica en una canilla o electrodoméstico?</h3>
-      <p>Evitar el contacto con el elemento y el agua, cortar la energía de forma segura si es posible y pedir un electricista de urgencia.</p>
+        <p>
+          Sentir un cosquilleo o una descarga eléctrica al tocar una canilla,
+          grifería, ducha eléctrica, heladera, lavarropas o estructura
+          metálica es una señal de alerta grave. Significa que hay tensión
+          donde no debería haberla o que las protecciones no están actuando
+          como corresponde.
+        </p>
 
-      <div class="cta-box">
-        <h2>¿Sentís descargas en artefactos, canillas o tableros?</h2>
-        <p>Emergencias y urgencias eléctricas las 24 horas en CABA y Gran Buenos Aires con técnico electricista matriculado.</p>
-        <a class="btn" href="tel:+541159156129">Llamar de Urgencia: 11 5915-6129</a>
-        <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20tengo%20una%20emergencia%20por%20descargas%20el%C3%A9ctricas%20y%20necesito%20atenci%C3%B3n%20urgente." target="_blank" rel="noopener">WhatsApp de Urgencia</a>
-      </div>
+        <div class="alert">
+          <strong>Riesgo grave de electrocución:</strong>
+          No toques la superficie que descarga, evitá el contacto con agua
+          o pisos húmedos cerca del punto de falla y pedí asistencia urgente.
+          No utilices duchas ni artefactos que puedan estar afectados.
+        </div>
 
-      <section class="related">
-        <h2>Otras urgencias eléctricas frecuentes</h2>
+        <h2>Causas habituales de descarga o cosquilleo</h2>
+
         <ul>
-          <li><a href="/urgencias/tablero-electrico-con-olor-a-quemado-o-chispas.html">Tablero eléctrico con olor a quemado o chispas</a></li>
-          <li><a href="/urgencias/salta-el-disyuntor-y-no-sube.html">Salta el disyuntor y no sube</a></li>
-          <li><a href="/urgencias/salta-la-termica-o-disyuntor-cuando-llueve.html">Salta la térmica o el disyuntor cuando llueve</a></li>
-          <li><a href="/urgencias/">Volver a Urgencias 24 hs</a></li>
-        </ul>
-      </section>
-    </article>
-  </main>
+          <li>
+            <strong>Fuga o derivación de tensión a masa:</strong>
+            Un cable pelado, humedad o falla interna en un artefacto
+            o luminaria transmite tensión hacia una carcasa o cañería.
+          </li>
 
-  <footer>
+          <li>
+            <strong>Deficiencia o ausencia de puesta a tierra:</strong>
+            Sin una descarga a tierra adecuada o con conexiones defectuosas,
+            la corriente puede circular por una persona que toca el elemento.
+          </li>
+
+          <li>
+            <strong>Disyuntor diferencial ausente, trabado o con falla:</strong>
+            El interruptor diferencial está diseñado para cortar ante
+            determinadas fugas a tierra; si falla o no existe, el riesgo aumenta.
+          </li>
+
+          <li>
+            <strong>Inversión de polaridad o fallas en el circuito:</strong>
+            Conexiones incorrectas o deterioro de aislaciones en el tablero
+            o los circuitos pueden generar situaciones peligrosas.
+          </li>
+        </ul>
+
+        <h2>Qué hacer de inmediato</h2>
+
+        <ol>
+          <li>
+            <strong>No vuelvas a tocar</strong>
+            la canilla, artefacto o zona con descarga, especialmente
+            si estás descalzo o mojado.
+          </li>
+
+          <li>
+            <strong>Cortá la alimentación general</strong>
+            desde el tablero solamente si podés acceder de forma segura,
+            sin pasar por zonas húmedas ni acercarte al punto de riesgo.
+            Si no es seguro, alejate y no intentes hacerlo.
+          </li>
+
+          <li>
+            <strong>Contactá de urgencia</strong>
+            para diagnosticar el origen de la fuga y verificar el estado
+            del disyuntor y la puesta a tierra.
+          </li>
+        </ol>
+
+        <h2>Preguntas frecuentes</h2>
+
+        <h3>¿Qué significa sentir una descarga o cosquilleo en una canilla, ducha o artefacto?</h3>
+
+        <p>
+          Que puede existir una derivación eléctrica o falla de aislación
+          hacia partes metálicas o cañerías, con un riesgo importante
+          si el sistema de protección no corta la corriente.
+        </p>
+
+        <h3>¿Qué hacer de inmediato si hay descarga eléctrica en una canilla o electrodoméstico?</h3>
+
+        <p>
+          Evitá el contacto con el elemento y el agua, cortá la energía
+          de forma segura si es posible y pedí asistencia de un
+          electricista de urgencia.
+        </p>
+
+      </article>
+
+    </div>
+  </section>
+
+  <section class="soft related">
+    <div class="wrap">
+
+      <h2>Otras urgencias eléctricas frecuentes</h2>
+
+      <p class="lead">
+        Consultá también estas guías sobre problemas eléctricos
+        que pueden requerir atención profesional.
+      </p>
+
+      <div class="article-card">
+        <ul>
+          <li>
+            <a href="/urgencias/tablero-electrico-con-olor-a-quemado-o-chispas.html">
+              Tablero eléctrico con olor a quemado o chispas
+            </a>
+          </li>
+
+          <li>
+            <a href="/urgencias/salta-el-disyuntor-y-no-sube.html">
+              Salta el disyuntor y no sube
+            </a>
+          </li>
+
+          <li>
+            <a href="/urgencias/salta-la-termica-o-disyuntor-cuando-llueve.html">
+              Salta la térmica o el disyuntor cuando llueve
+            </a>
+          </li>
+
+          <li>
+            <a href="/urgencias/">
+              Volver a Urgencias 24 hs
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+
+      <h2>¿Sentís descargas en artefactos, canillas o tableros?</h2>
+
+      <p>
+        Las descargas eléctricas no deben ignorarse.
+        Solicitá una revisión profesional para identificar
+        el origen de la falla y evaluar las protecciones.
+      </p>
+
+      <a class="btn" href="tel:+541159156129">
+        Llamar al 11 5915-6129
+      </a>
+
+      <a class="btn"
+         href="https://wa.me/5491159156129?text=Hola%2C%20tengo%20una%20emergencia%20por%20descargas%20el%C3%A9ctricas%20y%20necesito%20atenci%C3%B3n%20urgente."
+         target="_blank"
+         rel="noopener">
+        WhatsApp de urgencia
+      </a>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
     <strong>Electricista Matriculado 24hs</strong><br>
     Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559<br>
     Atención de urgencias eléctricas en CABA y Gran Buenos Aires, Argentina.
-  </footer>
+  </div>
+</footer>
+
 </body>
 </html>
