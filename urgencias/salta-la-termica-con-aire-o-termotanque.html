@@ -1,40 +1,360 @@
+
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Si salta la térmica al encender el aire acondicionado, termotanque o calefacción, puede haber sobrecarga, circuito compartido o cableado mal dimensionado. Conocé las causas y qué hacer.">
+  <meta name="theme-color" content="#111111">
+
   <title>Salta la Térmica con el Aire o Termotanque: Causas y Solución | 24 hs</title>
-  <meta name="description" content="Si salta la térmica al encender el aire acondicionado, termotanque o calefacción, suele haber sobrecarga, circuito compartido o cableado mal dimensionado. Qué hacer.">
+
   <link rel="canonical" href="https://electricista24horas.com.ar/urgencias/salta-la-termica-con-aire-o-termotanque.html">
+
   <style>
-    :root { --primary: #0f172a; --accent: #eab308; --accent-dark: #ca8a04; --bg: #f8fafc; --text: #1e293b; --muted: #475569; --card: #ffffff; --border: #e2e8f0; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    header { background: var(--primary); color: #fff; padding: 1rem 1.25rem; border-bottom: 3px solid var(--accent); }
-    .nav { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
-    .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; }
-    .brand span { color: var(--accent); }
-    .nav-links a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: .95rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; }
-    .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
-    .breadcrumb a { color: var(--muted); text-decoration: none; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: 0 2px 10px rgba(15,23,42,.04); margin-bottom: 1.5rem; }
-    h1 { font-size: 1.9rem; line-height: 1.25; color: var(--primary); margin-top: 0; }
-    h2 { font-size: 1.35rem; color: var(--primary); margin-top: 1.75rem; border-left: 4px solid var(--accent); padding-left: .75rem; }
-    .alert { background: #fef9c3; border-left: 4px solid var(--accent-dark); padding: 1rem 1.25rem; border-radius: 8px; margin: 1.25rem 0; }
-    .cta-box { background: var(--primary); color: #fff; border-radius: 12px; padding: 1.75rem; text-align: center; margin: 2rem 0; }
-    .cta-box h2 { color: #fff; border: none; padding: 0; margin-top: 0; }
-    .btn { display: inline-block; background: var(--accent); color: var(--primary); font-weight: 800; text-decoration: none; padding: .85rem 1.4rem; border-radius: 8px; margin: .4rem; font-size: 1rem; }
-    .btn:hover { background: #facc15; }
-    .btn-outline { background: transparent; color: #fff; border: 2px solid var(--accent); }
-    .btn-outline:hover { background: rgba(234,179,8,.15); }
-    .related ul { padding-left: 1.2rem; }
-    .related li { margin-bottom: .5rem; }
-    .related a { color: #0369a1; font-weight: 600; text-decoration: none; }
-    .related a:hover { text-decoration: underline; }
-    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 1.5rem 1rem; font-size: .9rem; margin-top: 3rem; line-height: 1.6; }
+    :root {
+      --ink: #111;
+      --paper: #fff;
+      --yellow: #ffd21a;
+      --muted: #5b5b5b;
+      --line: #e8e8e8;
+      --dark: #171717;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      width: min(1080px, 92%);
+      margin: auto;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      border-bottom: 4px solid var(--yellow);
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 15px 0;
+    }
+
+    .brand {
+      font-weight: 900;
+      letter-spacing: .3px;
+      font-size: 1.05rem;
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--yellow);
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 13px 18px;
+      border-radius: 8px;
+      gap: 8px;
+      transition: opacity .2s ease;
+    }
+
+    .btn:hover {
+      opacity: .88;
+    }
+
+    .btn-yellow {
+      background: var(--yellow);
+      color: #111;
+    }
+
+    .btn-outline {
+      border: 1px solid #777;
+      color: #fff;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #111 0%, #222 100%);
+      color: #fff;
+      padding: 48px 0;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      font-size: .82rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.1;
+      margin: 13px 0 18px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e7e7e7;
+      max-width: 780px;
+      margin-bottom: 0;
+    }
+
+    .strip {
+      background: var(--yellow);
+      padding: 12px 0;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    main {
+      padding: 35px 0 55px;
+    }
+
+    .breadcrumb {
+      font-size: .88rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .article-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 16px rgba(0,0,0,.05);
+    }
+
+    .article-card p {
+      margin: 12px 0;
+    }
+
+    .article-card ul,
+    .article-card ol {
+      padding-left: 24px;
+    }
+
+    .article-card li {
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.2;
+      margin: 32px 0 14px;
+      border-left: 5px solid var(--yellow);
+      padding-left: 14px;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      margin: 22px 0 8px;
+    }
+
+    .alert {
+      background: #fff8d8;
+      border-left: 5px solid var(--yellow);
+      padding: 17px 20px;
+      border-radius: 8px;
+      margin: 24px 0;
+    }
+
+    .alert strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .cta-box {
+      background: #111;
+      color: #fff;
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin: 35px 0;
+    }
+
+    .cta-box h2 {
+      color: #fff;
+      border: none;
+      padding: 0;
+      margin: 0 0 12px;
+    }
+
+    .cta-box p {
+      color: #e5e5e5;
+      max-width: 680px;
+      margin: 0 auto 18px;
+    }
+
+    .cta-box .btn {
+      margin: 6px;
+    }
+
+    .cta-box .btn-outline {
+      border: 1px solid var(--yellow);
+      color: #fff;
+    }
+
+    .related {
+      background: #f5f5f5;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-top: 30px;
+    }
+
+    .related h2 {
+      margin-top: 0;
+    }
+
+    .related ul {
+      padding-left: 22px;
+      margin-bottom: 0;
+    }
+
+    .related li {
+      margin: 10px 0;
+    }
+
+    .related a {
+      color: #111;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--yellow);
+      text-underline-offset: 3px;
+    }
+
+    .related a:hover {
+      color: #7a6100;
+    }
+
+    footer {
+      background: #111;
+      color: #ddd;
+      padding: 26px 0;
+      font-size: .92rem;
+      border-top: 4px solid var(--yellow);
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    .mobile-bar {
+      display: none;
+    }
+
+    @media(max-width:760px) {
+      .top {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .top-actions {
+        width: 100%;
+      }
+
+      .top-actions .btn {
+        flex: 1;
+      }
+
+      .hero {
+        padding: 40px 0;
+      }
+
+      main {
+        padding: 25px 0 40px;
+      }
+
+      .article-card {
+        padding: 21px;
+      }
+
+      .cta-box {
+        padding: 23px 17px;
+      }
+
+      .mobile-bar {
+        display: flex;
+        position: fixed;
+        z-index: 20;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 9px;
+        background: #111;
+        gap: 8px;
+        border-top: 2px solid var(--yellow);
+      }
+
+      .mobile-bar .btn {
+        flex: 1;
+        padding: 12px 8px;
+        font-size: .92rem;
+      }
+
+      body {
+        padding-bottom: 68px;
+      }
+    }
+
+    @media(max-width:480px) {
+      .brand {
+        font-size: .96rem;
+      }
+
+      .hero .btn {
+        width: 100%;
+        margin: 8px 0 0;
+      }
+
+      .cta-box .btn {
+        display: flex;
+        width: 100%;
+        margin: 9px 0;
+      }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -60,76 +380,141 @@
   }
   </script>
 </head>
-<body>
-  <header>
-    <nav class="nav">
-      <a href="/" class="brand">Electricista <span>24 Horas</span></a>
-      <div class="nav-links">
-        <a href="/">Inicio</a>
-        <a href="/urgencias/">Urgencias 24 hs</a>
-        <a href="/instalar.html">Instalaciones</a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
+<body>
+
+<header>
+  <div class="wrap top">
+
+    <a href="/" class="brand">ELECTRICISTA <span>24 HORAS</span> · MATRICULADO</a>
+
+    <nav class="top-actions" aria-label="Contacto">
+      <a class="btn btn-yellow" href="tel:+541159156129">Llamar: 11 5915-6129</a>
+
+      <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20me%20salta%20la%20t%C3%A9rmica%20al%20prender%20un%20equipo%20y%20necesito%20ayuda." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+
+    <div class="eyebrow">Urgencias eléctricas · Atención 24 horas</div>
+
+    <h1>Salta la Térmica con el Aire o Termotanque: Por Qué Pasa y Qué Hacer</h1>
+
+    <p>Cuando una llave termomagnética salta al encender un aire acondicionado, un termotanque eléctrico, una estufa o un horno, puede existir una sobrecarga, un circuito mal dimensionado o una falla en alguna conexión eléctrica.</p>
+
+  </div>
+</section>
+
+<div class="strip">
+  Electricista Matriculado · CABA y Gran Buenos Aires · Atención 24 hs
+</div>
+
+<main>
+  <div class="wrap">
+
     <div class="breadcrumb">
-      <a href="/">Inicio</a> › <a href="/urgencias/">Urgencias 24 hs</a> › Salta la térmica con el aire o termotanque
+      <a href="/">Inicio</a> ›
+      <a href="/urgencias/">Urgencias 24 hs</a> ›
+      Salta la térmica con el aire o termotanque
     </div>
 
-    <article class="card">
-      <h1>Salta la Térmica con el Aire o Termotanque: Por Qué Pasa y Qué Hacer</h1>
-      <p>Cuando una llave termomagnética salta al encender un aire acondicionado, un termotanque eléctrico, una estufa o un horno, el circuito suele estar exigido por encima de su capacidad real o presentar una falla de conexión en el recorrido de carga.</p>
+    <article class="article-card">
+
+      <p>Cuando una llave termomagnética salta al encender un equipo de alto consumo, es importante identificar la causa antes de volver a utilizarlo. La protección puede estar actuando por una sobrecarga, un cortocircuito o una conexión defectuosa.</p>
 
       <div class="alert">
-        <strong>Atención:</strong> Si notás olor a plástico quemado, el enchufe o la llave térmica están calientes al tacto o hay chispas, desconectá el equipo de inmediato y no fuerces la llave.
+        <strong>Atención: no fuerces la térmica.</strong>
+        Si notás olor a plástico quemado, chispas, humo, un enchufe caliente o marcas oscuras, no manipules el equipo ni intentes volver a conectar la alimentación. Si podés cortar la energía desde un lugar seguro, hacelo. Si hay humo o fuego, alejate y llamá a emergencias.
       </div>
 
       <h2>Causas más habituales en equipos de alto consumo</h2>
+
       <ul>
         <li><strong>Circuito compartido con otros consumos:</strong> El aire acondicionado o el termotanque está conectado en la misma línea que tomas de uso general, microondas, pava eléctrica o lavarropas.</li>
-        <li><strong>Pico de arranque o consumo sostenido:</strong> Los compresores de aire acondicionado y las resistencias de termotanques demandan corrientes elevadas que superan el calibre de la térmica o la sección de los cables.</li>
-        <li><strong>Falso contacto en toma, bornera o térmica:</strong> Un borne flojo o un enchufe desgastado genera resistencia eléctrica, eleva la temperatura y hace disparar la protección.</li>
-        <li><strong>Falla eléctrica interna del artefacto:</strong> Compresor trabado, resistencia en cortocircuito o derivación interna que exige corriente anormal al encender.</li>
+
+        <li><strong>Pico de arranque o consumo sostenido:</strong> Los compresores de aire acondicionado y las resistencias de termotanques demandan corrientes importantes que deben ser consideradas al dimensionar el circuito y sus protecciones.</li>
+
+        <li><strong>Falso contacto en toma, bornera o térmica:</strong> Un borne flojo o un enchufe deteriorado puede generar resistencia eléctrica, elevar la temperatura y provocar una situación peligrosa.</li>
+
+        <li><strong>Falla eléctrica interna del artefacto:</strong> Un compresor defectuoso, una resistencia dañada o una derivación interna pueden provocar el disparo de la protección.</li>
       </ul>
 
-      <h2>Qué podés verificar antes de llamar</h2>
+      <h2>Qué hacer si salta la térmica</h2>
+
       <ol>
-        <li><strong>Apagá otros artefactos de alto consumo</strong> antes de encender el aire acondicionado o el termotanque para probar si la térmica aguanta sin otros equipos activos.</li>
-        <li><strong>Revisá si hay zapatillas o alargues</strong> conectados en ese circuito y retirarlos de inmediato.</li>
-        <li><strong>Observá si el tablero o el toma tienen marcas oscuras</strong> o temperatura elevada.</li>
+        <li><strong>Dejá de utilizar el equipo.</strong> No intentes encenderlo repetidamente para comprobar si vuelve a saltar la protección.</li>
+
+        <li><strong>No uses zapatillas ni alargues</strong> para alimentar un aire acondicionado o termotanque de alto consumo. Estos equipos requieren una instalación adecuada a su potencia.</li>
+
+        <li><strong>No manipules enchufes, cables ni conexiones</strong> si están calientes, dañados, húmedos o presentan señales de quemadura.</li>
+
+        <li><strong>Solicitá una revisión profesional.</strong> Es necesario comprobar el consumo del equipo, la sección de los conductores, el estado de las conexiones y la protección instalada.</li>
       </ol>
 
-      <h2>Preguntas frecuentes</h2>
-      <h3>¿Por qué salta la térmica cuando prendo el aire acondicionado o el termotanque eléctrico?</h3>
-      <p>Porque son cargas importantes. Si la instalación no tiene un circuito bien dimensionado o si hay un contacto flojo en el trayecto, la corriente supera lo que el circuito soporta de forma segura.</p>
+      <h2>¿Por qué salta la térmica cuando prendo el aire acondicionado o el termotanque eléctrico?</h2>
 
-      <h3>¿Conviene conectar el aire o termotanque en un toma común?</h3>
-      <p>Para equipos de potencia significativa, lo correcto es evaluar la carga y contar con un circuito independiente y protecciones acordes desde el tablero.</p>
+      <p>Porque son equipos que pueden demandar una corriente importante. Si la instalación no tiene un circuito correctamente dimensionado, si comparte la línea con otros consumos o existe una conexión defectuosa, la protección puede disparar.</p>
+
+      <h2>¿Conviene conectar el aire o termotanque en un toma común?</h2>
+
+      <p>Para equipos de potencia significativa, lo adecuado es evaluar las características del artefacto y de la instalación. Puede ser necesario disponer de un circuito independiente desde el tablero, con conductores, toma y protecciones dimensionados según la potencia y las condiciones de instalación.</p>
 
       <div class="cta-box">
-        <h2>¿Necesitás resolver el disparo de tu térmica hoy?</h2>
+
+        <h2>¿Necesitás resolver el disparo de tu térmica?</h2>
+
         <p>Atención de urgencias e instalaciones eléctricas las 24 horas en CABA y GBA con electricista matriculado.</p>
-        <a class="btn" href="tel:+541159156129">Llamar al 11 5915-6129</a>
+
+        <a class="btn btn-yellow" href="tel:+541159156129">Llamar al 11 5915-6129</a>
+
         <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20me%20salta%20la%20t%C3%A9rmica%20al%20prender%20un%20equipo%20y%20necesito%20ayuda." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+
       </div>
 
       <section class="related">
+
         <h2>Otras guías de urgencias eléctricas</h2>
+
         <ul>
           <li><a href="/urgencias/salta-la-termica-sin-nada-enchufado.html">Salta la térmica sin nada enchufado: causas y riesgos</a></li>
+
           <li><a href="/urgencias/salta-el-disyuntor-y-no-sube.html">Salta el disyuntor y no sube: qué hacer paso a paso</a></li>
+
           <li><a href="/urgencias/sin-luz-medidor-prendido.html">No tengo luz pero el medidor está prendido</a></li>
+
           <li><a href="/urgencias/">Volver a Urgencias 24 hs</a></li>
         </ul>
-      </section>
-    </article>
-  </main>
 
-  <footer>
+      </section>
+
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+
     <strong>Electricista Matriculado 24hs</strong><br>
+
     Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559<br>
+
     Atención de urgencias eléctricas en CABA y Gran Buenos Aires, Argentina.
-  </footer>
+
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Contacto rápido">
+
+  <a class="btn btn-yellow" href="tel:+541159156129">Llamar</a>
+
+  <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20me%20salta%20la%20t%C3%A9rmica%20al%20prender%20un%20equipo%20y%20necesito%20ayuda." target="_blank" rel="noopener">WhatsApp</a>
+
+</div>
+
 </body>
 </html>
