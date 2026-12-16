@@ -1,38 +1,304 @@
+
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>El disyuntor no sube y me quedé sin luz: cómo encontrar la falla | Electricista 24 hs</title>
-  <meta name="description" content="El disyuntor diferencial protege contra descargas eléctricas y fugas a tierra. Descubrí por qué salta y no sube, qué desconectar y cuándo pedir urgencia.">
+
+  <title>El Disyuntor No Sube y Me Quedé Sin Luz: Cómo Encontrar la Falla | Electricista Matriculado</title>
+  <meta name="description" content="El disyuntor diferencial salta y no vuelve a subir. Conocé las posibles causas, cómo actuar con seguridad y cuándo solicitar atención eléctrica de urgencia 24 hs en CABA y GBA.">
   <link rel="canonical" href="https://electricista24horas.com.ar/urgencias/el-disyuntor-no-sube-sin-luz.html">
+  <meta name="robots" content="index,follow">
+
   <style>
-    :root { --primary: #0f172a; --accent: #eab308; --accent-dark: #ca8a04; --bg: #f8fafc; --text: #1e293b; --muted: #475569; --card: #ffffff; --border: #e2e8f0; }
+    :root {
+      --ink: #111;
+      --paper: #fff;
+      --yellow: #ffd21a;
+      --muted: #5b5b5b;
+      --line: #e8e8e8;
+    }
+
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    header { background: var(--primary); color: #fff; padding: 1rem 1.25rem; border-bottom: 3px solid var(--accent); }
-    .nav { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
-    .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; }
-    .brand span { color: var(--accent); }
-    .nav-links a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: .95rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; }
-    .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
-    .breadcrumb a { color: var(--muted); text-decoration: none; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: 0 2px 10px rgba(15,23,42,.04); margin-bottom: 1.5rem; }
-    h1 { font-size: 1.9rem; line-height: 1.25; color: var(--primary); margin-top: 0; }
-    h2 { font-size: 1.35rem; color: var(--primary); margin-top: 1.75rem; border-left: 4px solid var(--accent); padding-left: .75rem; }
-    .alert { background: #fef9c3; border-left: 4px solid var(--accent-dark); padding: 1rem 1.25rem; border-radius: 8px; margin: 1.25rem 0; }
-    .cta-box { background: var(--primary); color: #fff; border-radius: 12px; padding: 1.75rem; text-align: center; margin: 2rem 0; }
-    .cta-box h2 { color: #fff; border: none; padding: 0; margin-top: 0; }
-    .btn { display: inline-block; background: var(--accent); color: var(--primary); font-weight: 800; text-decoration: none; padding: .9rem 1.6rem; border-radius: 8px; margin-top: .75rem; font-size: 1.05rem; }
-    .btn:hover { background: #facc15; }
-    .related ul { padding-left: 1.2rem; }
-    .related li { margin-bottom: .5rem; }
-    .related a { color: #0369a1; font-weight: 600; text-decoration: none; }
-    .related a:hover { text-decoration: underline; }
-    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 1.5rem 1rem; font-size: .9rem; margin-top: 3rem; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: 92%;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--ink);
+      color: #fff;
+      border-bottom: 4px solid var(--yellow);
+    }
+
+    .top {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 14px 0;
+    }
+
+    .brand {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .brand span { color: var(--yellow); }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 700;
+      padding: 8px 10px;
+    }
+
+    .nav a:hover { color: var(--yellow); }
+
+    .nav .phone {
+      background: var(--yellow);
+      color: var(--ink);
+      border-radius: 6px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #111 0%, #292929 100%);
+      color: #fff;
+      padding: 48px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: .85rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      margin: 12px 0 18px;
+    }
+
+    .hero p {
+      color: #e5e5e5;
+      font-size: 1.08rem;
+      margin: 0 0 22px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 13px 19px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .btn:hover { background: #ffe36b; }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 2px solid var(--yellow);
+    }
+
+    .btn-outline:hover {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .proof {
+      background: #202020;
+      border: 1px solid #444;
+      border-left: 5px solid var(--yellow);
+      border-radius: 9px;
+      padding: 22px;
+    }
+
+    .proof strong {
+      display: block;
+      color: var(--yellow);
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .proof p {
+      font-size: .95rem;
+      margin: 0;
+    }
+
+    .strip {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 13px 0;
+      text-align: center;
+      font-weight: 800;
+    }
+
+    main { padding: 30px 0 50px; }
+
+    .breadcrumb {
+      color: var(--muted);
+      font-size: .88rem;
+      margin-bottom: 18px;
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .article-card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: clamp(20px, 4vw, 38px);
+      box-shadow: 0 3px 14px rgba(0,0,0,.045);
+    }
+
+    .article-card h2 {
+      font-size: 1.45rem;
+      line-height: 1.3;
+      border-left: 5px solid var(--yellow);
+      padding-left: 13px;
+      margin: 32px 0 15px;
+    }
+
+    .article-card h2:first-of-type { margin-top: 28px; }
+
+    .article-card h3 {
+      font-size: 1.12rem;
+      margin: 22px 0 8px;
+    }
+
+    .article-card p { margin: 12px 0; }
+
+    .article-card ul,
+    .article-card ol {
+      padding-left: 24px;
+    }
+
+    .article-card li { margin-bottom: 11px; }
+
+    .alert {
+      background: #fff5d6;
+      border-left: 5px solid var(--yellow);
+      padding: 17px 20px;
+      border-radius: 6px;
+      margin: 24px 0;
+    }
+
+    .cta-box {
+      background: var(--ink);
+      color: #fff;
+      border-radius: 10px;
+      padding: 30px 22px;
+      text-align: center;
+      margin: 35px 0;
+    }
+
+    .cta-box h2 {
+      color: #fff;
+      border: 0;
+      padding: 0;
+      margin: 0 0 12px;
+    }
+
+    .cta-box p {
+      color: #e5e5e5;
+      margin-bottom: 20px;
+    }
+
+    .related {
+      background: #f5f5f5;
+      border-radius: 9px;
+      padding: 20px 24px;
+      margin-top: 30px;
+    }
+
+    .related h2 { margin-top: 0; }
+
+    .related ul { padding-left: 22px; }
+
+    .related li { margin-bottom: 9px; }
+
+    .related a {
+      color: #222;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--yellow);
+      text-decoration-thickness: 2px;
+    }
+
+    footer {
+      background: var(--ink);
+      color: #ddd;
+      border-top: 4px solid var(--yellow);
+      text-align: center;
+      padding: 28px 15px;
+      font-size: .9rem;
+      line-height: 1.8;
+    }
+
+    footer strong { color: #fff; }
+
+    @media (max-width: 760px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .top { justify-content: center; text-align: center; }
+      .nav { justify-content: center; }
+      .hero { padding: 36px 0; }
+      .proof { margin-top: 5px; }
+    }
+
+    @media (max-width: 480px) {
+      .buttons { flex-direction: column; }
+      .buttons .btn { width: 100%; }
+      .article-card { padding: 20px; }
+      .nav { gap: 4px; }
+      .nav a { font-size: .85rem; padding: 7px; }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,73 +324,136 @@
   }
   </script>
 </head>
+
 <body>
+
   <header>
-    <nav class="nav">
+    <div class="wrap top">
       <a href="/" class="brand">Electricista <span>24 Horas</span></a>
-      <div class="nav-links">
+
+      <nav class="nav">
         <a href="/">Inicio</a>
         <a href="/urgencias/">Urgencias 24 hs</a>
         <a href="/instalar.html">Instalaciones</a>
-      </div>
-    </nav>
+        <a class="phone" href="tel:+541159156129">11 5915-6129</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> › <a href="/urgencias/">Urgencias 24 hs</a> › Salta el disyuntor y no sube
-    </div>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Urgencias eléctricas las 24 horas</div>
 
-    <article class="card">
-      <h1>El disyuntor no sube y me quedé sin luz: cómo encontrar la falla</h1>
-      <p>Cuando el disyuntor diferencial salta y no permite volver a subirlo, está cumpliendo su función de seguridad: detectar una fuga de corriente a tierra antes de que una persona sufra una descarga eléctrica. Identificar si la fuga proviene de un electrodoméstico o de la instalación fija permite recuperar el suministro de forma segura.</p>
+        <h1>El disyuntor no sube y me quedé sin luz: cómo encontrar la falla</h1>
 
-      <div class="alert">
-        <strong>Importante:</strong> Jamás trabes la palanca del disyuntor ni lo puentees. Si actúa, existe una derivación real o una falla interna que debe resolverse.
+        <p>Cuando el disyuntor diferencial salta y no permite volver a subirlo, puede estar detectando una fuga de corriente a tierra o existir una falla en el propio dispositivo. Es importante identificar el problema sin anular las protecciones eléctricas.</p>
+
+        <div class="buttons">
+          <a class="btn" href="tel:+541159156129">Llamar: 11 5915-6129</a>
+          <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20el%20disyuntor%20no%20sube%20y%20me%20qued%C3%A9%20sin%20luz.%20Necesito%20ayuda%20urgente." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </div>
 
-      <h2>Cómo aislar la falla en 4 pasos</h2>
+      <div class="proof">
+        <strong>Electricista matriculado</strong>
+        <p>
+          Luciano Enrique Didiego<br>
+          COPIME M.N. R003541<br>
+          CTPBA M.P. RIE-1-52559
+        </p>
+        <p style="margin-top:12px;">Atención de urgencias eléctricas en CABA y Gran Buenos Aires.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    Atención de urgencias eléctricas · CABA y Gran Buenos Aires · Servicio 24 hs
+  </div>
+
+  <main class="wrap">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a> ›
+      <a href="/urgencias/">Urgencias 24 hs</a> ›
+      Salta el disyuntor y no sube
+    </div>
+
+    <article class="article-card">
+
+      <p>Cuando el disyuntor diferencial salta y no permite volver a subirlo, está cumpliendo su función de seguridad: detectar una posible fuga de corriente a tierra antes de que una persona sufra una descarga eléctrica. Identificar si el problema proviene de un electrodoméstico, de la instalación fija o del propio dispositivo permite determinar cómo actuar de forma segura.</p>
+
+      <div class="alert">
+        <strong>Importante:</strong> Jamás trabes la palanca del disyuntor ni lo puentes. Si actúa, puede existir una derivación real o una falla que debe ser revisada. Anular esta protección puede provocar una descarga eléctrica grave.
+      </div>
+
+      <h2>Cómo orientar la búsqueda de la falla</h2>
+
+      <p>Si no hay olor a quemado, chispas, agua ni señales visibles de daño, algunas observaciones pueden ayudar a identificar el origen del problema. No retires tapas ni manipules cables o conexiones.</p>
+
       <ol>
-        <li><strong>Bajá todas las llaves térmicas de los circuitos:</strong> Con todas las térmicas abajo, intentá subir el disyuntor diferencial.</li>
-        <li><strong>Subí las térmicas de a una:</strong> Si el disyuntor se mantiene arriba, subí cada llave térmica lentamente una por una. La que haga caer el disyuntor señala el circuito afectado.</li>
-        <li><strong>Desenchufá los artefactos de ese circuito:</strong> Desconectá heladera, lavarropas, termotanque eléctrico, horno, microondas o estufas de esa línea y volvé a probar.</li>
-        <li><strong>Si no sube ni con todas las térmicas bajas:</strong> La fuga está en el cableado interno del tablero, en la línea entre disyuntor y térmicas, o el propio disyuntor está dañado.</li>
+        <li><strong>Observá si el disyuntor permanece abajo:</strong> No fuerces la palanca. Si no se mantiene en posición de encendido, puede haber una fuga activa, una falla interna o un problema en la instalación.</li>
+
+        <li><strong>Identificá si el problema comenzó al conectar un artefacto:</strong> Si ocurrió al encender un lavarropas, heladera, termotanque u otro equipo, dejalo desconectado únicamente si es seguro hacerlo.</li>
+
+        <li><strong>Prestá atención a la relación con la humedad:</strong> Si el corte aparece durante o después de una lluvia, puede existir ingreso de agua en luminarias exteriores, tomacorrientes, cajas o canalizaciones.</li>
+
+        <li><strong>Solicitá una revisión profesional:</strong> Un electricista matriculado puede comprobar los circuitos, medir el aislamiento, localizar fugas y verificar el funcionamiento del disyuntor.</li>
       </ol>
 
       <h2>Causas habituales de disparo del disyuntor</h2>
+
       <ul>
-        <li><strong>Electrodomésticos con pérdida de aislamiento:</strong> Resistencias quemadas o motores con humedad (lavarropas, heladeras, termotanques).</li>
+        <li><strong>Electrodomésticos con pérdida de aislamiento:</strong> Resistencias deterioradas o motores con humedad en lavarropas, heladeras y termotanques.</li>
+
         <li><strong>Humedad y filtraciones:</strong> Agua en cajas de luz, terrazas, balcones, jardines o paredes húmedas.</li>
-        <li><strong>Cables deteriorados o mordidos:</strong> Aislación dañada dentro de cañerías metálicas o cajas de pase.</li>
-        <li><strong>Falla mecánica del diferencial:</strong> Disyuntores antiguos que perdieron sensibilidad o quedaron trabados internamente.</li>
+
+        <li><strong>Cables deteriorados o mordidos:</strong> Aislación dañada dentro de cañerías, cajas de paso o canalizaciones.</li>
+
+        <li><strong>Falla mecánica del diferencial:</strong> Un disyuntor antiguo o deteriorado puede presentar problemas internos y no funcionar correctamente.</li>
+
+        <li><strong>Problemas en la instalación:</strong> Una derivación entre conductores o hacia tierra puede provocar el disparo del dispositivo.</li>
       </ul>
 
       <h2>Preguntas frecuentes</h2>
+
       <h3>¿Es seguro trabar el disyuntor para que no baje?</h3>
-      <p>No. Aunque trabes la palanca, el mecanismo interno de disparo sigue abriendo el circuito ante fuga y, si se fuerza, se anula la única protección personal contra electrocución.</p>
+
+      <p>No. Nunca se debe trabar, puentear ni anular un disyuntor diferencial. Este dispositivo protege a las personas frente a determinadas fugas de corriente. Si se elimina esa protección, aumenta el riesgo de electrocución y otros accidentes eléctricos.</p>
 
       <h3>¿Por qué salta el disyuntor cuando llueve?</h3>
-      <p>Porque ingresa agua en artefactos de exterior, timbres, portones automáticos o cajas con sellado deficiente, creando un camino de fuga a tierra.</p>
+
+      <p>Porque puede ingresar agua o humedad en artefactos de exterior, timbres, portones automáticos, tomacorrientes o cajas con sellado deficiente. Esa humedad puede generar un camino de fuga de corriente hacia tierra y hacer actuar al diferencial.</p>
 
       <div class="cta-box">
         <h2>¿El disyuntor sigue saltando y te quedaste sin luz?</h2>
-        <p>Guardia eléctrica 24 horas en CABA y GBA. Localizamos fugas a tierra con instrumental y restablecemos tu servicio hoy mismo.</p>
-        <a href="/urgencias/" class="btn">Llamar a Urgencias Eléctricas 24 hs</a>
+
+        <p>Atención de urgencias eléctricas las 24 horas en CABA y Gran Buenos Aires. Localización de fallas y revisión de instalaciones eléctricas.</p>
+
+        <a href="tel:+541159156129" class="btn">Llamar: 11 5915-6129</a>
+
+        <a href="https://wa.me/5491159156129?text=Hola%2C%20el%20disyuntor%20no%20sube%20y%20me%20qued%C3%A9%20sin%20luz.%20Necesito%20ayuda%20urgente." class="btn btn-outline" target="_blank" rel="noopener">WhatsApp de urgencia</a>
       </div>
 
       <section class="related">
         <h2>Guías relacionadas de urgencias eléctricas</h2>
+
         <ul>
           <li><a href="/urgencias/sin-luz-medidor-prendido.html">No tengo luz pero el medidor está prendido: qué revisar</a></li>
+
           <li><a href="/urgencias/salta-la-termica-sin-nada-enchufado.html">Salta la térmica sin nada enchufado: causas y riesgos</a></li>
+
           <li><a href="/urgencias/">Ver todos los servicios de urgencia 24 horas</a></li>
         </ul>
       </section>
+
     </article>
   </main>
 
   <footer>
-    Electricista Matriculado 24 Horas en CABA y GBA | Electricidad LED — Atención de urgencias e instalaciones.
+    <strong>Electricista Matriculado 24hs</strong><br>
+    Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559<br>
+    Atención de urgencias eléctricas en CABA y Gran Buenos Aires, Argentina.
   </footer>
+
 </body>
 </html>
