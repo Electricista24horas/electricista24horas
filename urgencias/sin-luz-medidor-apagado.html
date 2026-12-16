@@ -1,40 +1,318 @@
+
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>No Tengo Luz y el Medidor Está Apagado: Qué Significa | 24 hs</title>
+  <meta name="robots" content="index,follow">
+  <title>No Tengo Luz y el Medidor Está Apagado: Qué Significa | Electricista 24 hs</title>
   <meta name="description" content="Si no tenés luz y el medidor está apagado o sin display, puede ser un corte de calle, falta de fase o falla de acometida. Qué revisar y cómo actuar.">
   <link rel="canonical" href="https://electricista24horas.com.ar/urgencias/sin-luz-medidor-apagado.html">
+
   <style>
-    :root { --primary: #0f172a; --accent: #eab308; --accent-dark: #ca8a04; --bg: #f8fafc; --text: #1e293b; --muted: #475569; --card: #ffffff; --border: #e2e8f0; }
+    :root {
+      --ink: #111;
+      --paper: #fff;
+      --yellow: #ffd21a;
+      --muted: #5b5b5b;
+      --line: #e8e8e8;
+      --dark: #171717;
+    }
+
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    header { background: var(--primary); color: #fff; padding: 1rem 1.25rem; border-bottom: 3px solid var(--accent); }
-    .nav { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
-    .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; }
-    .brand span { color: var(--accent); }
-    .nav-links a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: .95rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; }
-    .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
-    .breadcrumb a { color: var(--muted); text-decoration: none; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: 0 2px 10px rgba(15,23,42,.04); margin-bottom: 1.5rem; }
-    h1 { font-size: 1.9rem; line-height: 1.25; color: var(--primary); margin-top: 0; }
-    h2 { font-size: 1.35rem; color: var(--primary); margin-top: 1.75rem; border-left: 4px solid var(--accent); padding-left: .75rem; }
-    .alert { background: #fef9c3; border-left: 4px solid var(--accent-dark); padding: 1rem 1.25rem; border-radius: 8px; margin: 1.25rem 0; }
-    .cta-box { background: var(--primary); color: #fff; border-radius: 12px; padding: 1.75rem; text-align: center; margin: 2rem 0; }
-    .cta-box h2 { color: #fff; border: none; padding: 0; margin-top: 0; }
-    .btn { display: inline-block; background: var(--accent); color: var(--primary); font-weight: 800; text-decoration: none; padding: .85rem 1.4rem; border-radius: 8px; margin: .4rem; font-size: 1rem; }
-    .btn:hover { background: #facc15; }
-    .btn-outline { background: transparent; color: #fff; border: 2px solid var(--accent); }
-    .btn-outline:hover { background: rgba(234,179,8,.15); }
-    .related ul { padding-left: 1.2rem; }
-    .related li { margin-bottom: .5rem; }
-    .related a { color: #0369a1; font-weight: 600; text-decoration: none; }
-    .related a:hover { text-decoration: underline; }
-    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 1.5rem 1rem; font-size: .9rem; margin-top: 3rem; line-height: 1.6; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    header {
+      background: var(--ink);
+      color: #fff;
+      border-bottom: 4px solid var(--yellow);
+      padding: 14px 0;
+    }
+
+    .wrap {
+      width: 92%;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+    .brand span { color: var(--yellow); }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .top-actions a {
+      color: #fff;
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .top-actions .call {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 9px 14px;
+      border-radius: 6px;
+    }
+
+    .top-actions .wa {
+      border: 1px solid var(--yellow);
+      padding: 8px 13px;
+      border-radius: 6px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #111, #292929);
+      color: #fff;
+      padding: 42px 0;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: .85rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      margin: 10px 0;
+    }
+
+    .hero p {
+      max-width: 780px;
+      color: #eee;
+      margin-bottom: 0;
+    }
+
+    .strip {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 12px 0;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    main { padding: 28px 0 45px; }
+
+    .breadcrumb {
+      color: var(--muted);
+      font-size: .88rem;
+      margin-bottom: 18px;
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    .article-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: clamp(20px, 4vw, 36px);
+      box-shadow: 0 5px 22px rgba(0,0,0,.05);
+    }
+
+    .article-card h2 {
+      font-size: 1.45rem;
+      line-height: 1.3;
+      margin: 30px 0 12px;
+      padding-left: 13px;
+      border-left: 5px solid var(--yellow);
+    }
+
+    .article-card h3 {
+      font-size: 1.12rem;
+      margin: 22px 0 8px;
+    }
+
+    .article-card p { margin: 12px 0; }
+
+    .article-card ul,
+    .article-card ol {
+      padding-left: 22px;
+    }
+
+    .article-card li { margin-bottom: 12px; }
+
+    .alert {
+      background: #fff8d9;
+      border-left: 5px solid var(--yellow);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 22px 0;
+    }
+
+    .cta-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 12px;
+      padding: 28px 22px;
+      text-align: center;
+      margin: 34px 0;
+    }
+
+    .cta-box h2 {
+      color: #fff;
+      border: 0;
+      padding: 0;
+      margin: 0 0 12px;
+    }
+
+    .cta-box p {
+      color: #eee;
+      margin-bottom: 18px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight: 900;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 7px;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 1px solid var(--yellow);
+      color: #fff;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 7px;
+    }
+
+    .related {
+      background: #f6f6f6;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-top: 30px;
+    }
+
+    .related h2 { margin-top: 0; }
+
+    .related ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+
+    .related li { margin-bottom: 9px; }
+
+    .related a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration-color: var(--yellow);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    footer {
+      background: var(--ink);
+      color: #ddd;
+      border-top: 4px solid var(--yellow);
+      padding: 28px 0 85px;
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    footer strong { color: var(--yellow); }
+
+    .mobile-bar { display: none; }
+
+    @media (max-width: 760px) {
+      .top {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .top-actions { justify-content: center; }
+
+      .hero { padding: 32px 0; }
+
+      .article-card { padding: 21px 17px; }
+
+      .mobile-bar {
+        display: flex;
+        position: fixed;
+        z-index: 1000;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #111;
+        padding: 10px;
+        gap: 9px;
+        border-top: 3px solid var(--yellow);
+      }
+
+      .mobile-bar a {
+        flex: 1;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 900;
+        padding: 11px 6px;
+        border-radius: 6px;
+        font-size: .9rem;
+      }
+
+      .mobile-call {
+        background: var(--yellow);
+        color: #111;
+      }
+
+      .mobile-wa {
+        border: 1px solid var(--yellow);
+        color: #fff;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .top-actions a { font-size: .85rem; }
+      .hero h1 { font-size: 2rem; }
+      .article-card h2 { font-size: 1.3rem; }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -45,7 +323,7 @@
         "name": "¿Qué significa que no haya luz y el medidor esté apagado?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Indica que no llega alimentación eléctrica al equipo de medición o que el medidor perdió tensión en su entrada. Puede deberse a un corte de red o fase de la distribuidora o a una falla en la acometida/tablero de medidores."
+          "text": "Indica que no llega alimentación eléctrica al equipo de medición o que el medidor perdió tensión en su entrada. Puede deberse a un corte de red o fase de la distribuidora o a una falla en la acometida o tablero de medidores."
         }
       },
       {
@@ -53,64 +331,100 @@
         "name": "¿Cuándo corresponde reclamar a la distribuidora?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cuando el corte afecta la red externa, una fase de calle o el propio medidor/acometida bajo órbita de la distribuidora, conviene registrar el reclamo formal con tu número de cliente y verificar la evolución del suministro."
+          "text": "Cuando el corte afecta la red externa, una fase de calle o el propio medidor o acometida bajo órbita de la distribuidora, conviene registrar el reclamo formal con tu número de cliente y verificar la evolución del suministro."
         }
       }
     ]
   }
   </script>
 </head>
+
 <body>
+
   <header>
-    <nav class="nav">
+    <div class="wrap top">
       <a href="/" class="brand">Electricista <span>24 Horas</span></a>
-      <div class="nav-links">
+
+      <nav class="top-actions">
         <a href="/">Inicio</a>
         <a href="/urgencias/">Urgencias 24 hs</a>
         <a href="/instalar.html">Instalaciones</a>
-      </div>
-    </nav>
+        <a class="call" href="tel:+541159156129">Llamar ahora</a>
+        <a class="wa" href="https://wa.me/5491159156129" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Urgencias eléctricas · CABA y GBA</div>
+      <h1>No tengo luz y el medidor está apagado: qué significa y qué hacer</h1>
+      <p>Si te quedaste sin luz y el medidor está completamente apagado, sin display ni señales luminosas, el problema puede estar en la alimentación que llega al medidor o en el suministro de la red.</p>
+    </div>
+  </section>
+
+  <div class="strip">
+    Electricista matriculado · Atención de urgencias las 24 horas
+  </div>
+
+  <main class="wrap">
+
     <div class="breadcrumb">
-      <a href="/">Inicio</a> › <a href="/urgencias/">Urgencias 24 hs</a> › Sin luz y el medidor apagado
+      <a href="/">Inicio</a> ›
+      <a href="/urgencias/">Urgencias 24 hs</a> ›
+      Sin luz y el medidor apagado
     </div>
 
-    <article class="card">
-      <h1>No Tengo Luz y el Medidor Está Apagado: Qué Significa y Qué Hacer</h1>
+    <article class="article-card">
+
       <p>Si te quedaste sin luz y el medidor está completamente apagado, sin display ni señales luminosas, el problema suele estar en la alimentación que llega al medidor o en el propio suministro de la red.</p>
 
       <div class="alert">
-        <strong>Seguridad en gabinetes y medidores:</strong> No fuerces tapas, candados ni manipules cables o borneras dentro de gabinetes de medidores.
+        <strong>Seguridad en gabinetes y medidores:</strong> No fuerces tapas, candados ni manipules cables, borneras o conexiones dentro de gabinetes de medidores. Si observás humo, chispas, olor a quemado o cables dañados, mantenete alejado y solicitá asistencia.
       </div>
 
       <h2>Posibles causas cuando el medidor no marca nada</h2>
+
       <ul>
-        <li><strong>Corte de suministro o falta de fase en la red:</strong> Interrupción en la línea de distribución o caída de una fase que alimenta la propiedad o el edificio.</li>
-        <li><strong>Falla en la acometida o conexión de entrada:</strong> Problema en la derivación hacia el medidor o un borne flojo/recalentado en la entrada.</li>
-        <li><strong>Medidor sin alimentación o con falla:</strong> En medidores digitales o de lectura remota, la falta de tensión de entrada deja la pantalla apagada.</li>
+        <li><strong>Corte de suministro o falta de fase en la red:</strong> Puede existir una interrupción en la línea de distribución o una falta de fase que afecte a la propiedad o al edificio.</li>
+
+        <li><strong>Falla en la acometida o conexión de entrada:</strong> Puede haber un problema en la derivación hacia el medidor o en una conexión de entrada. Si se observa calentamiento o daño, no debe manipularse.</li>
+
+        <li><strong>Medidor sin alimentación o con falla:</strong> En medidores digitales o de lectura remota, la falta de tensión de entrada puede dejar la pantalla apagada. También puede existir una falla propia del equipo.</li>
       </ul>
 
-      <h2>Qué hacer paso a paso</h2>
+      <h2>Qué hacer si no tenés luz y el medidor está apagado</h2>
+
       <ol>
-        <li><strong>Consultá con vecinos o en la cuadra:</strong> Verificá si hay corte general o si otros medidores están encendidos.</li>
-        <li><strong>Registrá el reclamo en tu distribuidora</strong> con tu número de cliente si se trata de un corte de red o falta de suministro externo.</li>
-        <li><strong>Verificá tu tablero interno</strong> para no dejar llaves encendidas sin control cuando vuelva la tensión.</li>
+        <li><strong>Consultá con vecinos o en la cuadra:</strong> Preguntá si también están sin suministro. Esto ayuda a identificar si puede tratarse de un corte general.</li>
+
+        <li><strong>Registrá el reclamo en tu distribuidora:</strong> Si el corte afecta a la red externa o al suministro de la zona, realizá el reclamo con tu número de cliente y conservá el número de gestión.</li>
+
+        <li><strong>Observá tu tablero interno sin manipular conexiones:</strong> Si podés verlo desde afuera y sin acercarte a partes dañadas, verificá si hay señales visibles de disparo de alguna protección. No abras el gabinete ni intentes intervenir el medidor.</li>
+
+        <li><strong>Desconectá equipos sensibles si es seguro hacerlo:</strong> Si el suministro vuelve de manera repentina, esto puede ayudar a evitar inconvenientes con algunos artefactos. No te acerques a enchufes o equipos mojados, dañados o con olor a quemado.</li>
       </ol>
 
+      <div class="alert">
+        <strong>Importante:</strong> El medidor y las conexiones de acometida pueden pertenecer al ámbito de la distribuidora. No deben abrirse ni repararse por cuenta propia. Un electricista puede revisar la instalación interna y determinar si la falla está dentro de la propiedad o corresponde reclamar a la empresa suministradora.
+      </div>
+
       <h2>Preguntas frecuentes</h2>
+
       <h3>¿Qué significa que no haya luz y el medidor esté apagado?</h3>
-      <p>Que al equipo de medición no le está llegando alimentación o que hay una interrupción antes o en el punto de medición.</p>
+      <p>Puede significar que al equipo de medición no le está llegando alimentación o que existe una interrupción antes o en el punto de medición. Para determinar el origen hay que distinguir entre una falla de la red, de la acometida o de la instalación interna.</p>
 
       <h3>¿Cuándo corresponde reclamar a la distribuidora?</h3>
-      <p>Cuando hay corte de calle, falta de fase en la red o falla en la acometida/medidor correspondiente a la distribuidora.</p>
+      <p>Cuando hay un corte de calle, falta de fase en la red o una falla en el medidor o en la acometida que corresponde a la distribuidora. Si otros vecinos también están sin suministro, es conveniente realizar el reclamo y consultar el estado del servicio.</p>
 
       <div class="cta-box">
         <h2>¿Necesitás orientación o revisión de tu instalación?</h2>
         <p>Atención de urgencias eléctricas las 24 horas en CABA y GBA por electricista matriculado.</p>
-        <a class="btn" href="tel:+541159156129">Llamar al 11 5915-6129</a>
-        <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20no%20tengo%20luz%20y%20el%20medidor%20est%C3%A1%20apagado." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+
+        <div class="cta-buttons">
+          <a class="btn" href="tel:+541159156129">Llamar al 11 5915-6129</a>
+          <a class="btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20no%20tengo%20luz%20y%20el%20medidor%20est%C3%A1%20apagado." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
       </div>
 
       <section class="related">
@@ -122,13 +436,23 @@
           <li><a href="/urgencias/">Volver a Urgencias 24 hs</a></li>
         </ul>
       </section>
+
     </article>
   </main>
 
   <footer>
-    <strong>Electricista Matriculado 24hs</strong><br>
-    Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559<br>
-    Atención de urgencias eléctricas en CABA y Gran Buenos Aires, Argentina.
+    <div class="wrap">
+      <p><strong>Electricista Matriculado 24 Horas</strong></p>
+      <p>Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559</p>
+      <p>Atención de urgencias eléctricas en CABA y Gran Buenos Aires, Argentina.</p>
+      <p>Teléfono: 11 5915-6129</p>
+    </div>
   </footer>
+
+  <div class="mobile-bar">
+    <a class="mobile-call" href="tel:+541159156129">Llamar ahora</a>
+    <a class="mobile-wa" href="https://wa.me/5491159156129?text=Hola%2C%20no%20tengo%20luz%20y%20el%20medidor%20est%C3%A1%20apagado." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
 </body>
 </html>
