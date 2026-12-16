@@ -1,40 +1,362 @@
+
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Tablero Eléctrico con Olor a Quemado o Chispas: Emergencia 24 hs</title>
   <meta name="description" content="Olor a quemado, chispas, zumbidos o cables calientes en el tablero eléctrico. Qué hacer de inmediato y cómo pedir un electricista de urgencia las 24 hs en CABA y GBA.">
+  <meta name="robots" content="index,follow">
+
   <link rel="canonical" href="https://electricista24horas.com.ar/urgencias/tablero-electrico-con-olor-a-quemado-o-chispas.html">
+
   <style>
-    :root { --primary: #0f172a; --accent: #eab308; --accent-dark: #ca8a04; --bg: #f8fafc; --text: #1e293b; --muted: #475569; --card: #ffffff; --border: #e2e8f0; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    header { background: var(--primary); color: #fff; padding: 1rem 1.25rem; border-bottom: 3px solid var(--accent); }
-    .nav { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
-    .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; }
-    .brand span { color: var(--accent); }
-    .nav-links a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: .95rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; }
-    .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
-    .breadcrumb a { color: var(--muted); text-decoration: none; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: 0 2px 10px rgba(15,23,42,.04); margin-bottom: 1.5rem; }
-    h1 { font-size: 1.9rem; line-height: 1.25; color: var(--primary); margin-top: 0; }
-    h2 { font-size: 1.35rem; color: var(--primary); margin-top: 1.75rem; border-left: 4px solid var(--accent); padding-left: .75rem; }
-    .alert { background: #fef9c3; border-left: 4px solid var(--accent-dark); padding: 1rem 1.25rem; border-radius: 8px; margin: 1.25rem 0; }
-    .cta-box { background: var(--primary); color: #fff; border-radius: 12px; padding: 1.75rem; text-align: center; margin: 2rem 0; }
-    .cta-box h2 { color: #fff; border: none; padding: 0; margin-top: 0; }
-    .btn { display: inline-block; background: var(--accent); color: var(--primary); font-weight: 800; text-decoration: none; padding: .85rem 1.4rem; border-radius: 8px; margin: .4rem; font-size: 1rem; }
-    .btn:hover { background: #facc15; }
-    .btn-outline { background: transparent; color: #fff; border: 2px solid var(--accent); }
-    .btn-outline:hover { background: rgba(234,179,8,.15); }
-    .related ul { padding-left: 1.2rem; }
-    .related li { margin-bottom: .5rem; }
-    .related a { color: #0369a1; font-weight: 600; text-decoration: none; }
-    .related a:hover { text-decoration: underline; }
-    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 1.5rem 1rem; font-size: .9rem; margin-top: 3rem; line-height: 1.6; }
+    :root {
+      --ink: #111;
+      --paper: #fff;
+      --yellow: #ffd21a;
+      --muted: #5b5b5b;
+      --line: #e8e8e8;
+      --dark: #171717;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      width: 92%;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .top {
+      background: var(--dark);
+      color: #fff;
+      border-bottom: 3px solid var(--yellow);
+      padding: 15px 0;
+    }
+
+    .top-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: #fff;
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.4px;
+    }
+
+    .brand span {
+      color: var(--yellow);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .top-actions a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 9px 13px;
+      border-radius: 6px;
+    }
+
+    .top-call {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .top-wa {
+      border: 1px solid var(--yellow);
+      color: #fff;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #111, #292929);
+      color: #fff;
+      padding: 48px 0 42px;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      text-transform: uppercase;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(30px, 5vw, 43px);
+      line-height: 1.15;
+      margin: 0 0 18px;
+      max-width: 850px;
+    }
+
+    .hero p {
+      color: #e5e5e5;
+      font-size: 17px;
+      max-width: 790px;
+      margin: 0;
+    }
+
+    .strip {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 12px 0;
+      font-weight: 800;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    main {
+      padding: 28px 0 45px;
+    }
+
+    .breadcrumb {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .article-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: clamp(20px, 4vw, 38px);
+      box-shadow: 0 4px 18px rgba(0,0,0,.045);
+    }
+
+    .article-card p {
+      margin: 0 0 17px;
+    }
+
+    .article-card h2 {
+      font-size: 23px;
+      line-height: 1.3;
+      margin: 34px 0 16px;
+      padding-left: 13px;
+      border-left: 5px solid var(--yellow);
+    }
+
+    .article-card h3 {
+      font-size: 18px;
+      margin: 24px 0 9px;
+    }
+
+    .article-card ul,
+    .article-card ol {
+      padding-left: 24px;
+      margin: 12px 0 20px;
+    }
+
+    .article-card li {
+      margin-bottom: 11px;
+    }
+
+    .alert {
+      background: #fff8d8;
+      border-left: 5px solid var(--yellow);
+      border-radius: 7px;
+      padding: 18px 20px;
+      margin: 24px 0;
+    }
+
+    .alert strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .cta-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 12px;
+      padding: 30px 22px;
+      text-align: center;
+      margin: 38px 0;
+    }
+
+    .cta-box h2 {
+      color: #fff;
+      border: none;
+      padding: 0;
+      margin: 0 0 12px;
+      font-size: 26px;
+    }
+
+    .cta-box p {
+      color: #e5e5e5;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight: 800;
+      text-decoration: none;
+      padding: 13px 20px;
+      border-radius: 7px;
+      margin: 5px;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 2px solid var(--yellow);
+    }
+
+    .related {
+      background: #f5f5f5;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-top: 35px;
+    }
+
+    .related h2 {
+      margin-top: 0;
+    }
+
+    .related ul {
+      margin-bottom: 0;
+    }
+
+    .related a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--yellow);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #ddd;
+      border-top: 3px solid var(--yellow);
+      text-align: center;
+      padding: 27px 15px 85px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    .mobile-bar {
+      display: none;
+    }
+
+    @media (max-width: 760px) {
+      .top-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .top-actions {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 36px 0;
+      }
+
+      .article-card h2 {
+        font-size: 21px;
+      }
+
+      .mobile-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background: #111;
+        padding: 9px;
+        gap: 9px;
+        border-top: 2px solid var(--yellow);
+      }
+
+      .mobile-bar a {
+        flex: 1;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 800;
+        padding: 12px 5px;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      .mobile-call {
+        background: var(--yellow);
+        color: #111;
+      }
+
+      .mobile-wa {
+        background: #fff;
+        color: #111;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .brand {
+        font-size: 19px;
+      }
+
+      .top-actions a {
+        font-size: 13px;
+      }
+
+      .article-card {
+        padding: 20px 17px;
+      }
+
+      .btn {
+        display: block;
+        margin: 10px 0;
+      }
+
+      .cta-box {
+        padding: 25px 17px;
+      }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -45,7 +367,7 @@
         "name": "¿Qué hacer si hay olor a quemado o chispas en el tablero eléctrico?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Si es seguro hacerlo sin acercarte a zonas humeantes o con chispas, cortá la alimentación general, no manipules cables sueltos ni borneras calientes y pedí asistencia inmediata a un electricista matriculado. Si hay fuego o humo intenso, evacuar y llamar a emergencias."
+          "text": "Alejate del tablero si hay chispas, humo, fuego o partes recalentadas. No toques llaves calientes, cables ni borneras. Cortá la alimentación general únicamente si el dispositivo de corte está en una zona segura y podés accionarlo sin exponerte. Si hay fuego o humo intenso, evacuá y llamá a emergencias. Solicitá asistencia de un electricista matriculado."
         }
       },
       {
@@ -53,83 +375,150 @@
         "name": "¿Por qué se recalentó una llave térmica o un borne del tablero?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Suele ocurrir por bornes flojos con falso contacto, sobrecarga sostenida, llaves o cables deteriorados o un cortocircuito incipiente que eleva la temperatura en el punto de conexión."
+          "text": "Puede ocurrir por bornes flojos con falso contacto, sobrecarga sostenida, llaves o cables deteriorados o conexiones defectuosas que elevan la temperatura en el punto de contacto. Es necesario revisar el tablero y verificar las condiciones de la instalación."
         }
       }
     ]
   }
   </script>
 </head>
+
 <body>
-  <header>
-    <nav class="nav">
+
+  <header class="top">
+    <div class="wrap top-inner">
       <a href="/" class="brand">Electricista <span>24 Horas</span></a>
-      <div class="nav-links">
-        <a href="/">Inicio</a>
-        <a href="/urgencias/">Urgencias 24 hs</a>
-        <a href="/instalar.html">Instalaciones</a>
+
+      <div class="top-actions">
+        <a class="top-call" href="tel:+541159156129">Llamar ahora</a>
+        <a class="top-wa" href="https://wa.me/5491159156129" target="_blank" rel="noopener">WhatsApp</a>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Urgencias eléctricas las 24 horas</div>
+      <h1>Tablero eléctrico con olor a quemado o chispas: qué hacer de urgencia</h1>
+      <p>El olor a plástico quemado, los zumbidos, las chispas o una llave térmica o disyuntor recalentado pueden indicar una falla eléctrica peligrosa. Conocé cómo actuar y cuándo solicitar asistencia inmediata.</p>
+    </div>
+  </section>
+
+  <div class="strip">
+    Atención de urgencias eléctricas en CABA y Gran Buenos Aires
+  </div>
+
+  <main class="wrap">
+
     <div class="breadcrumb">
-      <a href="/">Inicio</a> › <a href="/urgencias/">Urgencias 24 hs</a> › Tablero eléctrico con olor a quemado o chispas
+      <a href="/">Inicio</a> ›
+      <a href="/urgencias/">Urgencias 24 hs</a> ›
+      Tablero eléctrico con olor a quemado o chispas
     </div>
 
-    <article class="card">
-      <h1>Tablero Eléctrico con Olor a Quemado o Chispas: Qué Hacer de Urgencia</h1>
-      <p>El olor a plástico quemado, un zumbido, chispas o una llave térmica o disyuntor caliente en el tablero eléctrico son señales de emergencia. Indican recalentamiento o falla activa en conexiones, protecciones o conductores.</p>
+    <article class="article-card">
+
+      <p>El olor a plástico quemado, un zumbido, chispas o una llave térmica o disyuntor caliente en el tablero eléctrico son señales de alerta que requieren atención inmediata. Pueden indicar recalentamiento o una falla en conexiones, protecciones o conductores.</p>
 
       <div class="alert">
-        <strong>Emergencia eléctrica:</strong> No toques llaves calientes, cables pelados ni tapas dañadas. Si hay humo denso, chispas continuas o principio de incendio, alejate del sector y llamá a emergencias.
+        <strong>Atención: posible emergencia eléctrica.</strong>
+        No toques llaves calientes, cables pelados, borneras ni tapas dañadas. Si hay humo, chispas continuas o principio de incendio, alejate del sector y llamá a emergencias. No uses agua para intentar apagar un incendio eléctrico.
       </div>
 
       <h2>Qué provoca olor a quemado o chispas en el tablero</h2>
+
       <ul>
-        <li><strong>Bornes flojos o mal apretados:</strong> Un cable flojo en una térmica, disyuntor o bornera genera calor localizado y puede derretir aislaciones o carcasas.</li>
-        <li><strong>Sobrecarga prolongada:</strong> Exceso de consumo en el circuito o calibre inadecuado de protecciones y cables.</li>
-        <li><strong>Protecciones o cables agotados:</strong> Llaves antiguas o dañadas que perdieron firmeza en sus contactos internos.</li>
-        <li><strong>Cortocircuito o derivación:</strong> Fallas en la línea que producen descarga brusca y calor intenso.</li>
+        <li><strong>Bornes flojos o conexiones defectuosas:</strong> Un cable con contacto deficiente en una térmica, disyuntor o bornera puede generar calor localizado y deteriorar la aislación o la carcasa del componente.</li>
+
+        <li><strong>Sobrecarga prolongada:</strong> Un consumo excesivo en un circuito o una protección inadecuada para los conductores puede provocar calentamiento.</li>
+
+        <li><strong>Protecciones o cables deteriorados:</strong> Las llaves antiguas o dañadas pueden presentar fallas internas, contactos defectuosos o signos de recalentamiento.</li>
+
+        <li><strong>Cortocircuito o derivación:</strong> Una falla en un circuito puede producir una corriente anormal, disparo de protecciones y daños en las conexiones.</li>
       </ul>
 
-      <h2>Actuación inmediata paso a paso</h2>
+      <h2>Qué hacer inmediatamente ante un tablero recalentado</h2>
+
       <ol>
-        <li><strong>Priorizá tu seguridad:</strong> Mantené distancia si ves chispas, humo o derretimiento.</li>
-        <li><strong>Cortá la energía si es seguro hacerlo:</strong> Bajá la llave general o seccional sin exponerte a calor o fuego.</li>
-        <li><strong>Llamá o escribí de urgencia:</strong> Indicá tu barrio y qué está pasando en el tablero para coordinar asistencia inmediata.</li>
+        <li><strong>Priorizá tu seguridad:</strong> Mantené distancia si observás chispas, humo, fuego, plástico derretido o escuchás ruidos anormales provenientes del tablero.</li>
+
+        <li><strong>No manipules el tablero:</strong> No abras la tapa, no ajustes conexiones, no toques cables ni intentes identificar la falla desde el interior.</li>
+
+        <li><strong>Cortá la alimentación solamente si es seguro:</strong> Si el dispositivo de corte general está en un lugar accesible, sin humo, fuego, chispas ni partes calientes, podés accionarlo sin exponerte. Si existe cualquier riesgo, no te acerques.</li>
+
+        <li><strong>No vuelvas a conectar la instalación:</strong> No intentes rearmar repetidamente las protecciones ni reemplazar componentes por tu cuenta.</li>
+
+        <li><strong>Solicitá asistencia urgente:</strong> Informá qué observaste, si hay olor a quemado, humo, chispas o calentamiento y en qué barrio se encuentra el domicilio.</li>
       </ol>
 
+      <div class="alert">
+        <strong>Si hay fuego o humo intenso:</strong>
+        Alejá a las personas del sector, evacuá si corresponde y llamá a emergencias. No intentes combatir un incendio eléctrico con agua ni te acerques al tablero para cortar la energía si hacerlo implica riesgo.
+      </div>
+
+      <h2>Por qué no conviene seguir utilizando un tablero recalentado</h2>
+
+      <p>Una conexión floja o un componente deteriorado puede seguir elevando su temperatura incluso cuando el problema parece haber desaparecido. El recalentamiento puede dañar el aislamiento de los conductores, afectar otras protecciones y generar riesgo de incendio.</p>
+
+      <p>La revisión debe incluir el estado de las conexiones, las protecciones, los conductores y la correspondencia entre las cargas y los elementos instalados. No alcanza con reemplazar una llave sin determinar por qué se produjo el calentamiento.</p>
+
       <h2>Preguntas frecuentes</h2>
+
       <h3>¿Qué hacer si hay olor a quemado o chispas en el tablero eléctrico?</h3>
-      <p>Cortá la energía solo si podés hacerlo de forma segura, no manipules el interior del tablero y solicitá asistencia urgente de un electricista matriculado.</p>
+      <p>Alejarse del tablero y evitar cualquier contacto con sus componentes. Cortar la alimentación únicamente si el dispositivo de corte está en una zona segura y puede accionarse sin exposición. Si hay fuego o humo intenso, evacuar y llamar a emergencias. También se debe solicitar asistencia urgente de un electricista matriculado.</p>
 
       <h3>¿Por qué se recalentó una llave térmica o un borne del tablero?</h3>
-      <p>Por falsos contactos en los bornes, sobrecarga, deterioro de componentes o fallas en el circuito que generan temperatura excesiva.</p>
+      <p>Puede deberse a falsos contactos en los bornes, sobrecarga, deterioro de componentes o conexiones defectuosas que generan temperatura excesiva. Es necesario revisar el origen de la falla antes de volver a utilizar la instalación.</p>
 
       <div class="cta-box">
-        <h2>¿Emergencia en tu tablero eléctrico ahora?</h2>
+        <h2>¿Emergencia en tu tablero eléctrico?</h2>
+
         <p>Atención de urgencias eléctricas las 24 horas en CABA y Gran Buenos Aires con electricista matriculado.</p>
-        <a class="btn" href="tel:+541159156129">Llamar de Urgencia: 11 5915-6129</a>
-        <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20tengo%20una%20emergencia%20en%20el%20tablero%20el%C3%A9ctrico%20%28olor%20a%20quemado%20o%20chispas%29." target="_blank" rel="noopener">WhatsApp de Urgencia</a>
+
+        <a class="btn" href="tel:+541159156129">
+          Llamar de urgencia: 11 5915-6129
+        </a>
+
+        <a class="btn btn-outline" href="https://wa.me/5491159156129?text=Hola%2C%20tengo%20una%20emergencia%20en%20el%20tablero%20el%C3%A9ctrico%20%28olor%20a%20quemado%20o%20chispas%29." target="_blank" rel="noopener">
+          WhatsApp de urgencia
+        </a>
       </div>
 
       <section class="related">
         <h2>Otras urgencias eléctricas frecuentes</h2>
+
         <ul>
-          <li><a href="/urgencias/salta-la-termica-sin-nada-enchufado.html">Salta la térmica sin nada enchufado</a></li>
-          <li><a href="/urgencias/salta-el-disyuntor-y-no-sube.html">Salta el disyuntor y no sube</a></li>
-          <li><a href="/urgencias/sin-luz-medidor-prendido.html">No tengo luz pero el medidor está prendido</a></li>
-          <li><a href="/urgencias/">Volver a Urgencias 24 hs</a></li>
+          <li>
+            <a href="/urgencias/salta-la-termica-sin-nada-enchufado.html">Salta la térmica sin nada enchufado</a>
+          </li>
+
+          <li>
+            <a href="/urgencias/salta-el-disyuntor-y-no-sube.html">Salta el disyuntor y no sube</a>
+          </li>
+
+          <li>
+            <a href="/urgencias/sin-luz-medidor-prendido.html">No tengo luz pero el medidor está prendido</a>
+          </li>
+
+          <li>
+            <a href="/urgencias/">Volver a Urgencias 24 hs</a>
+          </li>
         </ul>
       </section>
+
     </article>
   </main>
 
   <footer>
-    <strong>Electricista Matriculado 24hs</strong><br>
+    <strong>Electricista Matriculado 24 Horas</strong><br>
     Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559<br>
     Atención de urgencias eléctricas en CABA y Gran Buenos Aires, Argentina.
   </footer>
+
+  <div class="mobile-bar">
+    <a class="mobile-call" href="tel:+541159156129">Llamar ahora</a>
+    <a class="mobile-wa" href="https://wa.me/5491159156129" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
 </body>
 </html>
