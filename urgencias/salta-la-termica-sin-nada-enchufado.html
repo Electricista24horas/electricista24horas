@@ -1,38 +1,323 @@
+
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salta la Térmica Sin Nada Enchufado: Causas y Riesgos | 24 hs</title>
-  <meta name="description" content="Si la llave térmica salta sin artefactos conectados, puede haber cortocircuito, cable dañado o humedad. Conocé las causas y qué hacer de inmediato.">
+  <meta name="robots" content="index,follow">
+  <title>Salta la Térmica Sin Nada Enchufado: Causas y Riesgos | Electricista 24 hs</title>
+  <meta name="description" content="Si la llave térmica salta sin artefactos conectados, puede haber un cortocircuito, cable dañado, humedad o una térmica defectuosa. Conocé las causas y qué hacer.">
   <link rel="canonical" href="https://electricista24horas.com.ar/urgencias/salta-la-termica-sin-nada-enchufado.html">
+
   <style>
-    :root { --primary: #0f172a; --accent: #eab308; --accent-dark: #ca8a04; --bg: #f8fafc; --text: #1e293b; --muted: #475569; --card: #ffffff; --border: #e2e8f0; }
+    :root {
+      --ink: #111;
+      --paper: #fff;
+      --yellow: #ffd21a;
+      --muted: #5b5b5b;
+      --line: #e8e8e8;
+      --dark: #171717;
+    }
+
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    header { background: var(--primary); color: #fff; padding: 1rem 1.25rem; border-bottom: 3px solid var(--accent); }
-    .nav { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
-    .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; }
-    .brand span { color: var(--accent); }
-    .nav-links a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: .95rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; }
-    .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
-    .breadcrumb a { color: var(--muted); text-decoration: none; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: 0 2px 10px rgba(15,23,42,.04); margin-bottom: 1.5rem; }
-    h1 { font-size: 1.9rem; line-height: 1.25; color: var(--primary); margin-top: 0; }
-    h2 { font-size: 1.35rem; color: var(--primary); margin-top: 1.75rem; border-left: 4px solid var(--accent); padding-left: .75rem; }
-    .alert { background: #fef9c3; border-left: 4px solid var(--accent-dark); padding: 1rem 1.25rem; border-radius: 8px; margin: 1.25rem 0; }
-    .cta-box { background: var(--primary); color: #fff; border-radius: 12px; padding: 1.75rem; text-align: center; margin: 2rem 0; }
-    .cta-box h2 { color: #fff; border: none; padding: 0; margin-top: 0; }
-    .btn { display: inline-block; background: var(--accent); color: var(--primary); font-weight: 800; text-decoration: none; padding: .9rem 1.6rem; border-radius: 8px; margin-top: .75rem; font-size: 1.05rem; }
-    .btn:hover { background: #facc15; }
-    .related ul { padding-left: 1.2rem; }
-    .related li { margin-bottom: .5rem; }
-    .related a { color: #0369a1; font-weight: 600; text-decoration: none; }
-    .related a:hover { text-decoration: underline; }
-    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 1.5rem 1rem; font-size: .9rem; margin-top: 3rem; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    header {
+      background: var(--ink);
+      color: #fff;
+      border-bottom: 4px solid var(--yellow);
+      padding: 14px 0;
+    }
+
+    .wrap {
+      width: 92%;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+    .brand span { color: var(--yellow); }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .top-actions a {
+      color: #fff;
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .top-actions .call {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 9px 14px;
+      border-radius: 6px;
+    }
+
+    .top-actions .wa {
+      border: 1px solid var(--yellow);
+      padding: 8px 13px;
+      border-radius: 6px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #111, #292929);
+      color: #fff;
+      padding: 42px 0;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: .85rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      margin: 10px 0;
+    }
+
+    .hero p {
+      max-width: 780px;
+      color: #eee;
+      margin-bottom: 0;
+    }
+
+    .strip {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 12px 0;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    main {
+      padding: 28px 0 45px;
+    }
+
+    .breadcrumb {
+      color: var(--muted);
+      font-size: .88rem;
+      margin-bottom: 18px;
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    .article-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: clamp(20px, 4vw, 36px);
+      box-shadow: 0 5px 22px rgba(0,0,0,.05);
+    }
+
+    .article-card h2 {
+      font-size: 1.45rem;
+      line-height: 1.3;
+      margin: 30px 0 12px;
+      padding-left: 13px;
+      border-left: 5px solid var(--yellow);
+    }
+
+    .article-card h3 {
+      font-size: 1.12rem;
+      margin: 22px 0 8px;
+    }
+
+    .article-card p { margin: 12px 0; }
+
+    .article-card ul {
+      padding-left: 22px;
+    }
+
+    .article-card li {
+      margin-bottom: 12px;
+    }
+
+    .alert {
+      background: #fff8d9;
+      border-left: 5px solid var(--yellow);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 22px 0;
+    }
+
+    .cta-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 12px;
+      padding: 28px 22px;
+      text-align: center;
+      margin: 34px 0;
+    }
+
+    .cta-box h2 {
+      color: #fff;
+      border: 0;
+      padding: 0;
+      margin: 0 0 12px;
+    }
+
+    .cta-box p {
+      color: #eee;
+      margin-bottom: 18px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      font-weight: 900;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 7px;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 1px solid var(--yellow);
+      color: #fff;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 7px;
+    }
+
+    .related {
+      background: #f6f6f6;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-top: 30px;
+    }
+
+    .related h2 {
+      margin-top: 0;
+    }
+
+    .related ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+
+    .related li { margin-bottom: 9px; }
+
+    .related a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration-color: var(--yellow);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    footer {
+      background: var(--ink);
+      color: #ddd;
+      border-top: 4px solid var(--yellow);
+      padding: 28px 0 85px;
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    footer strong { color: var(--yellow); }
+
+    .mobile-bar { display: none; }
+
+    @media (max-width: 760px) {
+      .top {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .top-actions { justify-content: center; }
+
+      .hero { padding: 32px 0; }
+
+      .article-card { padding: 21px 17px; }
+
+      .mobile-bar {
+        display: flex;
+        position: fixed;
+        z-index: 1000;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #111;
+        padding: 10px;
+        gap: 9px;
+        border-top: 3px solid var(--yellow);
+      }
+
+      .mobile-bar a {
+        flex: 1;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 900;
+        padding: 11px 6px;
+        border-radius: 6px;
+        font-size: .9rem;
+      }
+
+      .mobile-call {
+        background: var(--yellow);
+        color: #111;
+      }
+
+      .mobile-wa {
+        border: 1px solid var(--yellow);
+        color: #fff;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .top-actions a { font-size: .85rem; }
+      .hero h1 { font-size: 2rem; }
+      .article-card h2 { font-size: 1.3rem; }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,7 +328,7 @@
         "name": "¿Puede romperse una llave térmica con el tiempo?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Con los años y los ciclos de calentamiento o disparos previos, el mecanismo termomagnético interno pierde calibración y puede disparar sin carga real."
+          "text": "Sí. Las llaves térmicas tienen una vida útil mecánica y eléctrica. El desgaste, los ciclos de calentamiento y los disparos anteriores pueden afectar su funcionamiento y hacer necesario su reemplazo."
         }
       },
       {
@@ -51,60 +336,108 @@
         "name": "¿Sirve poner una térmica de mayor amperaje para que deje de saltar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Colocar una llave térmica de mayor calibre sin cambiar la sección de los cables provoca recalentamiento peligroso en los conductores y riesgo de incendio."
+          "text": "No. Colocar una llave térmica de mayor calibre sin verificar la sección de los conductores puede dejar los cables sin protección adecuada, provocar recalentamiento y generar riesgo de incendio. La protección debe dimensionarse según la instalación."
         }
       }
     ]
   }
   </script>
 </head>
+
 <body>
+
   <header>
-    <nav class="nav">
+    <div class="wrap top">
       <a href="/" class="brand">Electricista <span>24 Horas</span></a>
-      <div class="nav-links">
+
+      <nav class="top-actions">
         <a href="/">Inicio</a>
         <a href="/urgencias/">Urgencias 24 hs</a>
         <a href="/instalar.html">Instalaciones</a>
-      </div>
-    </nav>
+        <a class="call" href="tel:+541159156129">Llamar ahora</a>
+        <a class="wa" href="https://wa.me/5491159156129" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Urgencias eléctricas · CABA y GBA</div>
+      <h1>Salta la térmica sin nada enchufado: causas y riesgos</h1>
+      <p>Si la llave termomagnética se dispara aunque no haya artefactos conectados, el problema puede estar en el cableado fijo, una luminaria, una caja de derivación o en la propia protección.</p>
+    </div>
+  </section>
+
+  <div class="strip">
+    Electricista matriculado · Atención de urgencias las 24 horas
+  </div>
+
+  <main class="wrap">
+
     <div class="breadcrumb">
-      <a href="/">Inicio</a> › <a href="/urgencias/">Urgencias 24 hs</a> › Salta la térmica sin nada enchufado
+      <a href="/">Inicio</a> ›
+      <a href="/urgencias/">Urgencias 24 hs</a> ›
+      Salta la térmica sin nada enchufado
     </div>
 
-    <article class="card">
-      <h1>Salta la Térmica Sin Nada Enchufado: Por Qué Ocurre y Cómo Actuar</h1>
-      <p>La llave termomagnética protege los cables de tu instalación frente a sobrecargas y cortocircuitos. Cuando una térmica dispara sin que haya electrodomésticos conectados en ese circuito, el origen está en el cableado fijo, una caja de derivación, un portalámparas en corto o la propia llave térmica deteriorada.</p>
+    <article class="article-card">
+
+      <p>La llave termomagnética protege los cables de tu instalación frente a sobrecargas y cortocircuitos. Cuando una térmica dispara sin que haya electrodomésticos conectados en ese circuito, el origen puede estar en el cableado fijo, una caja de derivación, un portalámparas en corto o la propia llave térmica deteriorada.</p>
 
       <div class="alert">
-        <strong>No insistas subiendo la llave:</strong> Cada vez que subís una térmica sobre un cortocircuito directo, se produce un arco eléctrico que daña contactos, cables y puede iniciar fuego dentro de la cañería.
+        <strong>No insistas subiendo la llave:</strong> Si la térmica vuelve a dispararse, no la fuerces ni intentes mantenerla conectada. Los disparos repetidos pueden indicar una falla eléctrica que necesita diagnóstico. Si hay olor a quemado, humo, chispas o calentamiento, mantenete alejado del tablero y solicitá asistencia urgente.
       </div>
 
       <h2>Principales causas cuando no hay nada enchufado</h2>
+
       <ul>
-        <li><strong>Cortocircuito fase-neutro en la instalación:</strong> Cables viejos con aislación reseca o derretida que entran en contacto dentro de una caja o caño.</li>
-        <li><strong>Perforación accidental en pared:</strong> Un tornillo, tarugo o clavo colocado recientemente para colgar un cuadro, televisor o mueble que tocó un caño eléctrico.</li>
-        <li><strong>Humedad en cajas o luminarias:</strong> Filtraciones de techo o pared que generan puente eléctrico en empalmes o portalámparas.</li>
-        <li><strong>Llave térmica fatigada o defectuosa:</strong> El bimetal o el mecanismo magnético interno pierde calibración tras años de uso y dispara en vacío.</li>
+        <li><strong>Cortocircuito fase-neutro en la instalación:</strong> Cables con aislación deteriorada, reseca o dañada pueden entrar en contacto dentro de una caja o cañería.</li>
+
+        <li><strong>Perforación accidental en una pared:</strong> Un tornillo, tarugo o clavo colocado recientemente para colgar un cuadro, televisor o mueble podría haber alcanzado un conducto eléctrico y dañado un cable.</li>
+
+        <li><strong>Humedad en cajas o luminarias:</strong> Filtraciones en techos o paredes pueden afectar empalmes, cajas, conexiones o portalámparas y provocar fallas eléctricas.</li>
+
+        <li><strong>Llave térmica fatigada o defectuosa:</strong> El mecanismo interno puede deteriorarse con el uso, el calentamiento y los disparos anteriores. Una térmica defectuosa también puede requerir reemplazo.</li>
       </ul>
 
       <h2>Diferencia rápida: térmica vs. disyuntor</h2>
-      <p>Conviene confirmar qué elemento actuó en el tablero: la <strong>térmica</strong> protege los conductores ante exceso de corriente o cortocircuito, mientras que el <strong>disyuntor</strong> protege a las personas ante fugas a tierra. Ambos requieren enfoques distintos de diagnóstico.</p>
+
+      <p>Conviene identificar qué elemento actuó en el tablero, porque cumplen funciones diferentes:</p>
+
+      <ul>
+        <li><strong>Llave térmica:</strong> protege los conductores frente a sobrecargas y cortocircuitos.</li>
+        <li><strong>Disyuntor diferencial:</strong> detecta fugas de corriente y brinda protección frente a determinados riesgos de contacto eléctrico.</li>
+      </ul>
+
+      <p>Si no estás seguro de cuál se disparó, no manipules el tablero para probar. Un electricista puede identificar el dispositivo que actuó y determinar el origen de la falla.</p>
+
+      <h2>¿Qué hacer si salta la térmica y no hay nada enchufado?</h2>
+
+      <p>Que no haya artefactos conectados a los tomacorrientes no significa que el circuito esté libre de consumo o fallas: también forman parte de él las luminarias, las cajas de conexión y todo el cableado fijo.</p>
+
+      <ul>
+        <li>No intentes subir la térmica repetidamente.</li>
+        <li>No retires tapas ni abras cajas o el tablero para buscar la falla.</li>
+        <li>Si notás humedad, olor a quemado, chispas o temperatura anormal, mantenete alejado de la instalación afectada.</li>
+        <li>Solicitá una revisión para localizar el problema antes de volver a utilizar el circuito.</li>
+      </ul>
 
       <h2>Preguntas frecuentes</h2>
+
       <h3>¿Puede romperse una llave térmica con el tiempo?</h3>
-      <p>Sí. Las llaves térmicas tienen vida útil mecánica y eléctrica; tras varios disparos por cortocircuito o trabajo al límite de temperatura pueden fallar y requerir reemplazo normalizado.</p>
+      <p>Sí. Las llaves térmicas tienen una vida útil mecánica y eléctrica. El desgaste, los ciclos de calentamiento y los disparos anteriores pueden afectar su funcionamiento y hacer necesario su reemplazo.</p>
 
       <h3>¿Sirve poner una térmica de mayor amperaje?</h3>
-      <p>Nunca se debe subir el calibre de la térmica sin verificar la sección del cable (por ejemplo, 1,5 mm², 2,5 mm² o 4 mm²). La térmica está para proteger al cable antes de que se queme.</p>
+      <p>No. Nunca se debe aumentar el calibre de la térmica sin verificar previamente la sección de los cables y las características de la instalación. La protección debe estar correctamente dimensionada para proteger los conductores y evitar recalentamientos peligrosos.</p>
 
       <div class="cta-box">
-        <h2>¿Necesitás localizar un cortocircuito o cambiar una térmica?</h2>
-        <p>Servicio de electricista matriculado las 24 horas en CABA y GBA. Reparación segura de cortocircuitos, tableros y circuitos.</p>
-        <a href="/urgencias/" class="btn">Solicitar Urgencia Eléctrica 24 hs</a>
+        <h2>¿Necesitás localizar un cortocircuito o revisar una térmica?</h2>
+        <p>Servicio de electricista matriculado las 24 horas en CABA y GBA. Diagnóstico de fallas, cortocircuitos, tableros y circuitos eléctricos.</p>
+
+        <div class="cta-buttons">
+          <a class="btn" href="tel:+541159156129">Llamar al 11 5915-6129</a>
+          <a class="btn-outline" href="https://wa.me/5491159156129" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
       </div>
 
       <section class="related">
@@ -115,11 +448,23 @@
           <li><a href="/urgencias/">Ver todos los servicios de urgencia 24 horas</a></li>
         </ul>
       </section>
+
     </article>
   </main>
 
   <footer>
-    Electricista Matriculado 24 Horas en CABA y GBA | Electricidad LED — Atención de urgencias e instalaciones.
+    <div class="wrap">
+      <p><strong>Electricista Matriculado 24 Horas</strong></p>
+      <p>Atención de urgencias e instalaciones eléctricas en CABA y GBA.</p>
+      <p>Luciano Enrique Didiego · COPIME M.N. R003541 · CTPBA M.P. RIE-1-52559</p>
+      <p>Teléfono: 11 5915-6129</p>
+    </div>
   </footer>
+
+  <div class="mobile-bar">
+    <a class="mobile-call" href="tel:+541159156129">Llamar ahora</a>
+    <a class="mobile-wa" href="https://wa.me/5491159156129" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
 </body>
 </html>
