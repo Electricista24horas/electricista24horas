@@ -671,6 +671,19 @@
   0%, 100% { opacity: 1; }
   50% { opacity: 0.1; }
 }
+    #whatsapp-desktop {
+      display: none;
+      animation: titilar 2s infinite;
+    }
+    @media screen and (min-width: 768px) {
+      #whatsapp-desktop {
+        display: flex;
+      }
+    }
+    @keyframes titilar {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.1; }
+    }
   </style>
 
   <link rel="manifest" href="manifest.json" />
@@ -976,22 +989,6 @@
          alt="WhatsApp" 
          style="width: 70%; height: 70%;" />
   </a>
-
-  <style>
-    #whatsapp-desktop {
-      display: none;
-      animation: titilar 2s infinite;
-    }
-    @media screen and (min-width: 768px) {
-      #whatsapp-desktop {
-        display: flex;
-      }
-    }
-    @keyframes titilar {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.1; }
-    }
-  </style>
 
   <!-- SCRIPT PARA DRAG DEL BOTÓN WHATSAPP -->
   <script>
